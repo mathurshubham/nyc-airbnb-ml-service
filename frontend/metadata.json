@@ -1,0 +1,5 @@
+{
+  "name": "NYC Airbnb Price Predictor",
+  "description": "A machine learning powered application to predict Airbnb nightly rates in New York City based on location and amenities.",
+  "requestFramePermissions": []
+}
