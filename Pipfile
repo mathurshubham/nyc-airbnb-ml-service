@@ -1,0 +1,28 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+pandas = "*"
+numpy = "*"
+scikit-learn = "*"
+xgboost = "*"
+fastapi = "*"
+uvicorn = "*"
+pydantic = "*"
+gunicorn = "*"
+joblib = "*"
+category-encoders = "*"
+
+[dev-packages]
+jupyter = "*"
+notebook = "*"
+matplotlib = "*"
+seaborn = "*"
+hyperopt = "*"
+requests = "*"
+
+[requires]
+python_version = "3.10"
+python_full_version = "3.10.16"
