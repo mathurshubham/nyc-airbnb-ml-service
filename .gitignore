@@ -1,0 +1,43 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual Environments (Pipenv creates these elsewhere usually, but good to have)
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Distribution / Packaging
+build/
+dist/
+*.egg-info/
+
+# IDE settings
+.vscode/
+.idea/
+
+# === Project Specific ===
+
+# 1. Data (Never commit raw data)
+data/
+*.csv
+
+# 2. Models (We usually don't commit large binary models)
+# Note: If your model is small (<50MB), you CAN commit it. 
+# But for "Senior" best practices, we usually gitignore them and 
+# download them during deployment (or build them in Docker).
+# For this course, checking it in is acceptable if <100MB.
+# Uncomment the line below to IGNORE the model files:
+# models/
+# *.pkl
+# *.bin
+
+# 3. Logs
+logs/
+*.log
